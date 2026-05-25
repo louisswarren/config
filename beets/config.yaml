@@ -1,0 +1,40 @@
+directory: /local/media/music
+library: /local/media/music/beets.db
+
+paths:
+  default: $albumartist/%if{$original_year,$original_year,$year} - $album/$track - $title
+  comp: Compilations/%if{$original_year,$original_year,$year} - $album/$track - $title
+  singleton: $artist/Non-Album/$title
+
+import:
+  move: yes
+  write: yes
+  incremental: yes
+
+  set_fields:
+    year: %if{$original_year,$original_year,$year}
+
+asciify_paths: yes
+original_date: yes
+
+clutter:
+  - Thumbs.DB
+  - .DS_Store
+  - '*.jpg'
+  - .jpg
+  - '*.url'
+  - .url
+
+plugins:
+  - edit
+  - embedart
+  - fetchart
+  - missing
+  - musicbrainz
+
+fetchart:
+  sources: '*'
+
+match:
+  preferred:
+    original_year: yes
