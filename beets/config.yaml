@@ -2,14 +2,16 @@ directory: /local/media/music
 library: /local/media/music/beets.db
 
 paths:
-  default: $albumartist/%if{$original_year,$original_year,$year} - $album/$track - $title
-  comp: Compilations/%if{$original_year,$original_year,$year} - $album/$track - $title
+  default: $albumartist/%if{$original_year,$original_year,$year} $album/$track $title
+  comp: Compilations/%if{$original_year,$original_year,$year} $album/$track $title
   singleton: $artist/Non-Album/$title
 
 import:
   move: yes
   write: yes
   incremental: yes
+
+  languages: en
 
   set_fields:
     year: %if{$original_year,$original_year,$year}
