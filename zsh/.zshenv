@@ -18,3 +18,4 @@ export       ZDOTDIR="$XDG_CONFIG_HOME"/zsh
 
 eval $(keychain --eval --quiet id_ed25519)
 export PYTHONPATH=/home/louis/python-packages
+export PYTHON_BASIC_REPL=1

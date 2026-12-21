@@ -1,5 +1,6 @@
 nnoremap <buffer><f9> :w<cr>:!python3 "%"<cr>
-nnoremap <buffer><f5> :!python3 -i "%"<cr>
+nnoremap <buffer><F4> :execute '!./.venv/bin/python -i -c '.shellescape('import sys; p=sys.argv[1]; exec(compile(open(p).read(),p,"exec"),globals()); s=sys.argv[2]; exec(compile(open(s).read(),s,"exec"),globals())').' '.shellescape(expand('%:p')).' '.shellescape(expand('~/.config/python/startup.py'))<CR>
+nnoremap <buffer><F5> :execute '!python3 -i -c '.shellescape('import sys; p=sys.argv[1]; exec(compile(open(p).read(),p,"exec"),globals()); s=sys.argv[2]; exec(compile(open(s).read(),s,"exec"),globals())').' '.shellescape(expand('%:p')).' '.shellescape(expand('~/.config/python/startup.py'))<CR>
 setlocal expandtab
 nnoremap <f6> i"""<esc>:r! python3 %<cr>o"""<esc>
 
