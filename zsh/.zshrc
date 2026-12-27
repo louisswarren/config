@@ -61,6 +61,9 @@ alias ....='cd ../../..'
 
 alias sudoeditdiff='VISUAL=vimdiff sudoedit'
 
+alias scp='echo "Do not use scp. Instead do\nrcp"'
+alias rcp='rsync -av --progress'
+
 # stty -ixon
 source /usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 

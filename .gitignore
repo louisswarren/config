@@ -21,6 +21,7 @@ pulse/
 qutebrowser/bookmarks/
 qutebrowser/qsettings/
 qutebrowser/quickmarks
+rclone
 rstudio
 vim/spell/
 zdoom/

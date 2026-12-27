@@ -88,7 +88,7 @@ HOST_EULER(`
 		"scroll-step": 1,
 		"format": "{icon} {volume}%",
 		"format-bluetooth": "{icon} {volume}%",
-		"format-muted": " {volume}%",
+		"format-muted": "{icon} {volume}%",
 		"format-icons": {
 			"headphones": "",
 			"handsfree": "",
@@ -96,7 +96,7 @@ HOST_EULER(`
 			"phone": "",
 			"portable": "",
 			"car": "",
-			"default": ["", ""]
+			"default": ["-", "-"]
 		},
 	},
 

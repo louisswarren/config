@@ -93,6 +93,11 @@ input "2:10:TPPS/2_IBM_TrackPoint" {
 	pointer_accel -0.2
 }
 
+input "9639:64097:Compx_2.4G_Receiver_Mouse" {
+	accel_profile adaptive
+	pointer_accel 0.2
+}
+
 ### Key bindings
 
 ## General
@@ -162,7 +167,7 @@ bindsym $mod+Shift+e      exec swaynag -t warning -m 'Exit Sway?.' -b 'Yes ' 'sw
 ## Launchers
 bindsym $mod+d exec       $menu
 bindsym $mod+Return       exec $term
-bindsym $mod+Shift+w      exec qutebrowser
+bindsym $mod+Shift+w      exec firefox
 bindsym $super+p          exec mediaplay
 bindsym $super+c          exec configure
 
