@@ -51,6 +51,7 @@ set directory^=$HOME/.vim/tmp//
 syntax enable
 set background=dark
 colorscheme base16-gruvbox-dark-hard
+set termguicolors
 
 set cursorline
 set number
